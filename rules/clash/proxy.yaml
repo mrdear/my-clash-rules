@@ -1,6 +1,6 @@
 # Proxy List for Clash rule-provider
-# Updated: 2026-12-02 19:33:40
-# Total domains: 27217
+# Updated: 2026-12-03 23:08:12
+# Total domains: 27219
 payload:
   - '000webhost.com'
   - '01.org'
@@ -1374,7 +1374,6 @@ payload:
   - 'alibabacloud.com.my'
   - 'alibabacloud.com.sg'
   - 'alibabacloud.com.tw'
-  - 'alibabacloudsso.com'
   - 'alicloud.com'
   - 'alienware.ae'
   - 'alienware.at'
@@ -1985,6 +1984,7 @@ payload:
   - 'apple.co.uk'
   - 'apple.com'
   - 'apple.com.af'
+  - 'apple.com.akadns.net'
   - 'apple.com.au'
   - 'apple.com.bo'
   - 'apple.com.br'
@@ -5963,6 +5963,7 @@ payload:
   - 'conair.me'
   - 'conan.xxx'
   - 'conda.io'
+  - 'configuration-lb.ls-apple.com.akadns.net'
   - 'connaissancesfinancierespratiques.ca'
   - 'connect-in-canada.com'
   - 'connectcommerce.hk'
@@ -19467,6 +19468,7 @@ payload:
   - 'puripuriunkomura.com'
   - 'pursuestar.com'
   - 'pururin.to'
+  - 'push-apple.com.akadns.net'
   - 'pushgrow.io'
   - 'pussy-pics.net'
   - 'pussy3dporn.com'
@@ -21450,7 +21452,6 @@ payload:
   - 'snjulebu.com'
   - 'snk-corp.co.jp'
   - 'snk-corp.info'
-  - 'snkesports.com'
   - 'snkplaymore.info'
   - 'snmc.io'
   - 'snow.me'
@@ -25699,6 +25700,7 @@ payload:
   - 'wwr-stardom.com'
   - 'wwtbam.com'
   - 'www-bestbuystores.com'
+  - 'www-cdn.icloud.com.akadns.net'
   - 'www-facebook.com'
   - 'www-paypal.info'
   - 'www-paypal.us'

@@ -1,6 +1,6 @@
 # Proxy List for Quantumult X
-# Updated: 2026-12-02 19:33:40
-# Total domains: 27217
+# Updated: 2026-12-03 23:08:12
+# Total domains: 27219
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,01.org,PROXY
@@ -1374,7 +1374,6 @@ HOST-SUFFIX,alibabacloud.com.hk,PROXY
 HOST-SUFFIX,alibabacloud.com.my,PROXY
 HOST-SUFFIX,alibabacloud.com.sg,PROXY
 HOST-SUFFIX,alibabacloud.com.tw,PROXY
-HOST-SUFFIX,alibabacloudsso.com,PROXY
 HOST-SUFFIX,alicloud.com,PROXY
 HOST-SUFFIX,alienware.ae,PROXY
 HOST-SUFFIX,alienware.at,PROXY
@@ -1985,6 +1984,7 @@ HOST-SUFFIX,apple.co.th,PROXY
 HOST-SUFFIX,apple.co.uk,PROXY
 HOST-SUFFIX,apple.com,PROXY
 HOST-SUFFIX,apple.com.af,PROXY
+HOST-SUFFIX,apple.com.akadns.net,PROXY
 HOST-SUFFIX,apple.com.au,PROXY
 HOST-SUFFIX,apple.com.bo,PROXY
 HOST-SUFFIX,apple.com.br,PROXY
@@ -5963,6 +5963,7 @@ HOST-SUFFIX,comsoc.org,PROXY
 HOST-SUFFIX,conair.me,PROXY
 HOST-SUFFIX,conan.xxx,PROXY
 HOST-SUFFIX,conda.io,PROXY
+HOST-SUFFIX,configuration-lb.ls-apple.com.akadns.net,PROXY
 HOST-SUFFIX,connaissancesfinancierespratiques.ca,PROXY
 HOST-SUFFIX,connect-in-canada.com,PROXY
 HOST-SUFFIX,connectcommerce.hk,PROXY
@@ -19467,6 +19468,7 @@ HOST-SUFFIX,purextc.com,PROXY
 HOST-SUFFIX,puripuriunkomura.com,PROXY
 HOST-SUFFIX,pursuestar.com,PROXY
 HOST-SUFFIX,pururin.to,PROXY
+HOST-SUFFIX,push-apple.com.akadns.net,PROXY
 HOST-SUFFIX,pushgrow.io,PROXY
 HOST-SUFFIX,pussy-pics.net,PROXY
 HOST-SUFFIX,pussy3dporn.com,PROXY
@@ -21450,7 +21452,6 @@ HOST-SUFFIX,sni1dcb6gl.wpc.edgecastcdn.net,PROXY
 HOST-SUFFIX,snjulebu.com,PROXY
 HOST-SUFFIX,snk-corp.co.jp,PROXY
 HOST-SUFFIX,snk-corp.info,PROXY
-HOST-SUFFIX,snkesports.com,PROXY
 HOST-SUFFIX,snkplaymore.info,PROXY
 HOST-SUFFIX,snmc.io,PROXY
 HOST-SUFFIX,snow.me,PROXY
@@ -25699,6 +25700,7 @@ HOST-SUFFIX,wwitv.com,PROXY
 HOST-SUFFIX,wwr-stardom.com,PROXY
 HOST-SUFFIX,wwtbam.com,PROXY
 HOST-SUFFIX,www-bestbuystores.com,PROXY
+HOST-SUFFIX,www-cdn.icloud.com.akadns.net,PROXY
 HOST-SUFFIX,www-facebook.com,PROXY
 HOST-SUFFIX,www-paypal.info,PROXY
 HOST-SUFFIX,www-paypal.us,PROXY
