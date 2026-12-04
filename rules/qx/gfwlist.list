@@ -1,6 +1,6 @@
 # GFW List for Quantumult X
-# Updated: 2026-12-03 23:08:12
-# Total domains: 4151
+# Updated: 2026-12-04 12:22:36
+# Total domains: 4154
 
 HOST-SUFFIX,000webhost.com,GFWLIST
 HOST-SUFFIX,1-apple.com.tw,GFWLIST
@@ -2864,6 +2864,7 @@ HOST-SUFFIX,putty.org,GFWLIST
 HOST-SUFFIX,pximg.net,GFWLIST
 HOST-SUFFIX,python.com.tw,GFWLIST
 HOST-SUFFIX,qbittorrent.org,GFWLIST
+HOST-SUFFIX,qgcmz.com,GFWLIST
 HOST-SUFFIX,qgirl.com.tw,GFWLIST
 HOST-SUFFIX,qi-gong.me,GFWLIST
 HOST-SUFFIX,qianbai.tw,GFWLIST
@@ -3794,6 +3795,7 @@ HOST-SUFFIX,vtunnel.com,GFWLIST
 HOST-SUFFIX,vultryhw.com,GFWLIST
 HOST-SUFFIX,w-pool.com,GFWLIST
 HOST-SUFFIX,waffle1999.com,GFWLIST
+HOST-SUFFIX,waifulabs.com,GFWLIST
 HOST-SUFFIX,wainao.me,GFWLIST
 HOST-SUFFIX,walletconnect.com,GFWLIST
 HOST-SUFFIX,walletconnect.org,GFWLIST
@@ -4004,6 +4006,7 @@ HOST-SUFFIX,xn--ngstr-lra8j.com,GFWLIST
 HOST-SUFFIX,xn--noss43i.com,GFWLIST
 HOST-SUFFIX,xn--oiq.cc,GFWLIST
 HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,GFWLIST
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,GFWLIST
 HOST-SUFFIX,xn--u2u927b.com,GFWLIST
 HOST-SUFFIX,xn--vuqv2cf7wzyig79c.com,GFWLIST
 HOST-SUFFIX,xnpool.com,GFWLIST
