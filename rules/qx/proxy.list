@@ -1,6 +1,6 @@
 # Proxy List for Quantumult X
-# Updated: 2026-12-09 08:56:14
-# Total domains: 27231
+# Updated: 2026-12-10 12:25:06
+# Total domains: 27230
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,01.org,PROXY
@@ -17345,13 +17345,9 @@ HOST-SUFFIX,ntdvn.com,PROXY
 HOST-SUFFIX,nthlink.com,PROXY
 HOST-SUFFIX,ntl.fyi,PROXY
 HOST-SUFFIX,ntnews.com.au,PROXY
-HOST-SUFFIX,ntp-b.nist.gov,PROXY
-HOST-SUFFIX,ntp-c.colorado.edu,PROXY
-HOST-SUFFIX,ntp-d.nist.gov,PROXY
 HOST-SUFFIX,ntp-os01.ocn.ad.jp,PROXY
 HOST-SUFFIX,ntp-tk01.ocn.ad.jp,PROXY
 HOST-SUFFIX,ntp-tk02.ocn.ad.jp,PROXY
-HOST-SUFFIX,ntp-wwv.nist.gov,PROXY
 HOST-SUFFIX,ntp.dnsbalance.ring.gr.jp,PROXY
 HOST-SUFFIX,ntp.fiord.ru,PROXY
 HOST-SUFFIX,ntp.jst.mfeed.ad.jp,PROXY
@@ -19650,6 +19646,8 @@ HOST-SUFFIX,qwant.com,PROXY
 HOST-SUFFIX,qwant.de,PROXY
 HOST-SUFFIX,qwant.fr,PROXY
 HOST-SUFFIX,qwant.it,PROXY
+HOST-SUFFIX,qwen.ai,PROXY
+HOST-SUFFIX,qwenlm.ai,PROXY
 HOST-SUFFIX,qysg.cc,PROXY
 HOST-SUFFIX,qysg7.buzz,PROXY
 HOST-SUFFIX,qysg8.buzz,PROXY
@@ -21997,6 +21995,7 @@ HOST-SUFFIX,stc-server.com,PROXY
 HOST-SUFFIX,stc.com.sa,PROXY
 HOST-SUFFIX,stcroixmosquito.com,PROXY
 HOST-SUFFIX,stcroixmosquitoproject.com,PROXY
+HOST-SUFFIX,stdtime.gov.hk,PROXY
 HOST-SUFFIX,stealthex.io,PROXY
 HOST-SUFFIX,steam-api.com,PROXY
 HOST-SUFFIX,steam-chat.com,PROXY
@@ -23019,14 +23018,18 @@ HOST-SUFFIX,time-messenger.ru,PROXY
 HOST-SUFFIX,time.apple.com,PROXY
 HOST-SUFFIX,time.asia.apple.com,PROXY
 HOST-SUFFIX,time.aws.com,PROXY
+HOST-SUFFIX,time.chu.nrc.ca,PROXY
 HOST-SUFFIX,time.cloudflare.com,PROXY
 HOST-SUFFIX,time.com,PROXY
 HOST-SUFFIX,time.euro.apple.com,PROXY
 HOST-SUFFIX,time.facebook.com,PROXY
 HOST-SUFFIX,time.google.com,PROXY
 HOST-SUFFIX,time.gov,PROXY
+HOST-SUFFIX,time.hko.hk,PROXY
 HOST-SUFFIX,time.nist.gov,PROXY
 HOST-SUFFIX,time.nrc.ca,PROXY
+HOST-SUFFIX,time.smg.gov.mo,PROXY
+HOST-SUFFIX,time.ufe.cz,PROXY
 HOST-SUFFIX,time.windows.com,PROXY
 HOST-SUFFIX,time1.facebook.com,PROXY
 HOST-SUFFIX,time1.google.com,PROXY
@@ -23910,11 +23913,7 @@ HOST-SUFFIX,ustibetcommittee.org,PROXY
 HOST-SUFFIX,ustream.tv,PROXY
 HOST-SUFFIX,usvimosquito.com,PROXY
 HOST-SUFFIX,usvimosquitoproject.com,PROXY
-HOST-SUFFIX,ut1-time.colorado.edu,PROXY
 HOST-SUFFIX,ut1-wwv.nist.gov,PROXY
-HOST-SUFFIX,utcnist.colorado.edu,PROXY
-HOST-SUFFIX,utcnist2.colorado.edu,PROXY
-HOST-SUFFIX,utcnist3.colorado.edu,PROXY
 HOST-SUFFIX,utdstc.com,PROXY
 HOST-SUFFIX,utopianpal.com,PROXY
 HOST-SUFFIX,uts-api.itunes.apple.com,PROXY
