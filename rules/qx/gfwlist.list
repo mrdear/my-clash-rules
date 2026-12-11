@@ -1,6 +1,6 @@
 # GFW List for Quantumult X
-# Updated: 2026-12-10 12:25:06
-# Total domains: 4154
+# Updated: 2026-12-11 13:05:20
+# Total domains: 4156
 
 HOST-SUFFIX,000webhost.com,GFWLIST
 HOST-SUFFIX,1-apple.com.tw,GFWLIST
@@ -513,6 +513,7 @@ HOST-SUFFIX,business-humanrights.org,GFWLIST
 HOST-SUFFIX,business.page,GFWLIST
 HOST-SUFFIX,businessinsider.com,GFWLIST
 HOST-SUFFIX,businesstoday.com.tw,GFWLIST
+HOST-SUFFIX,buygpt.pro,GFWLIST
 HOST-SUFFIX,buzzorange.com,GFWLIST
 HOST-SUFFIX,buzzsprout.com,GFWLIST
 HOST-SUFFIX,bvpn.com,GFWLIST
@@ -741,6 +742,7 @@ HOST-SUFFIX,codeshare.io,GFWLIST
 HOST-SUFFIX,codeskulptor.org,GFWLIST
 HOST-SUFFIX,cofacts.tw,GFWLIST
 HOST-SUFFIX,coffeemanga.to,GFWLIST
+HOST-SUFFIX,cohere.com,GFWLIST
 HOST-SUFFIX,coinbase.com,GFWLIST
 HOST-SUFFIX,coinbene.com,GFWLIST
 HOST-SUFFIX,coinex.com,GFWLIST

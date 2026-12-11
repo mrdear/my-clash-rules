@@ -1,6 +1,6 @@
 # GFW List for Clash rule-provider
-# Updated: 2026-12-10 12:25:06
-# Total domains: 4154
+# Updated: 2026-12-11 13:05:20
+# Total domains: 4156
 payload:
   - '+.000webhost.com'
   - '+.1-apple.com.tw'
@@ -513,6 +513,7 @@ payload:
   - '+.business.page'
   - '+.businessinsider.com'
   - '+.businesstoday.com.tw'
+  - '+.buygpt.pro'
   - '+.buzzorange.com'
   - '+.buzzsprout.com'
   - '+.bvpn.com'
@@ -741,6 +742,7 @@ payload:
   - '+.codeskulptor.org'
   - '+.cofacts.tw'
   - '+.coffeemanga.to'
+  - '+.cohere.com'
   - '+.coinbase.com'
   - '+.coinbene.com'
   - '+.coinex.com'
