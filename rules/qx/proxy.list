@@ -1,6 +1,6 @@
 # Proxy List for Quantumult X
-# Updated: 2026-12-11 13:05:20
-# Total domains: 27230
+# Updated: 2026-12-12 13:13:35
+# Total domains: 27231
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,01.org,PROXY
@@ -4806,6 +4806,7 @@ HOST-SUFFIX,buycheapbeatsbydreshop.com,PROXY
 HOST-SUFFIX,buycheapbeatsdreuk.com,PROXY
 HOST-SUFFIX,buydrdrebeatbox.com,PROXY
 HOST-SUFFIX,buyfast-paysmart.net,PROXY
+HOST-SUFFIX,buygpt.pro,PROXY
 HOST-SUFFIX,buyingfacebooklikes.com,PROXY
 HOST-SUFFIX,buyitnow.com,PROXY
 HOST-SUFFIX,buyitnow.net,PROXY
