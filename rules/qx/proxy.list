@@ -1,6 +1,6 @@
 # Proxy List for Quantumult X
-# Updated: 2026-12-12 13:13:35
-# Total domains: 27231
+# Updated: 2026-12-13 11:05:19
+# Total domains: 27238
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,01.org,PROXY
@@ -1095,6 +1095,8 @@ HOST-SUFFIX,ai7995.site,PROXY
 HOST-SUFFIX,ai91porn.cc,PROXY
 HOST-SUFFIX,aiaa.org,PROXY
 HOST-SUFFIX,aiasahi.jp,PROXY
+HOST-SUFFIX,aicode.clients.google.com,PROXY
+HOST-SUFFIX,aicode.clients6.google.com,PROXY
 HOST-SUFFIX,aicu.cc,PROXY
 HOST-SUFFIX,aidc.com.tw,PROXY
 HOST-SUFFIX,aihub.top,PROXY
@@ -1426,7 +1428,9 @@ HOST-SUFFIX,alivevmax.com,PROXY
 HOST-SUFFIX,alivevue.com,PROXY
 HOST-SUFFIX,aljazeera.com,PROXY
 HOST-SUFFIX,aljazeera.net,PROXY
+HOST-SUFFIX,alkalicore-pa.clients.google.com,PROXY
 HOST-SUFFIX,alkalicore-pa.clients6.google.com,PROXY
+HOST-SUFFIX,alkalimakersuite-pa.clients.google.com,PROXY
 HOST-SUFFIX,alkalimakersuite-pa.clients6.google.com,PROXY
 HOST-SUFFIX,alkasir.com,PROXY
 HOST-SUFFIX,all-sex-links.com,PROXY
@@ -1831,6 +1835,7 @@ HOST-SUFFIX,anthropic.com,PROXY
 HOST-SUFFIX,anthropic.team,PROXY
 HOST-SUFFIX,antigravity-pa.googleapis.com,PROXY
 HOST-SUFFIX,antigravity.googleapis.com,PROXY
+HOST-SUFFIX,antigravity.static.usercontent.goog,PROXY
 HOST-SUFFIX,antiphishing.nl,PROXY
 HOST-SUFFIX,antiphishing.ru,PROXY
 HOST-SUFFIX,antiwave.net,PROXY
@@ -19648,6 +19653,7 @@ HOST-SUFFIX,qwant.de,PROXY
 HOST-SUFFIX,qwant.fr,PROXY
 HOST-SUFFIX,qwant.it,PROXY
 HOST-SUFFIX,qwen.ai,PROXY
+HOST-SUFFIX,qwen.com,PROXY
 HOST-SUFFIX,qwenlm.ai,PROXY
 HOST-SUFFIX,qysg.cc,PROXY
 HOST-SUFFIX,qysg7.buzz,PROXY
@@ -25128,6 +25134,7 @@ HOST-SUFFIX,webcamjackers.com,PROXY
 HOST-SUFFIX,webcammedellin.co,PROXY
 HOST-SUFFIX,webcams.tv,PROXY
 HOST-SUFFIX,webcamtubexxx.com,PROXY
+HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com,PROXY
 HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,PROXY
 HOST-SUFFIX,webcitation.org,PROXY
 HOST-SUFFIX,webex.ca,PROXY
