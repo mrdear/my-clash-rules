@@ -1,6 +1,6 @@
 # Proxy List for Quantumult X
-# Updated: 2026-12-14 11:52:53
-# Total domains: 27238
+# Updated: 2026-12-15 17:52:38
+# Total domains: 27241
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,01.org,PROXY
@@ -1349,6 +1349,7 @@ HOST-SUFFIX,alexa.com,PROXY
 HOST-SUFFIX,alexanderstreet.com,PROXY
 HOST-SUFFIX,alfa.me,PROXY
 HOST-SUFFIX,alfabank.ru,PROXY
+HOST-SUFFIX,alfabank.sale,PROXY
 HOST-SUFFIX,alfabank.st,PROXY
 HOST-SUFFIX,alfadirect.ru,PROXY
 HOST-SUFFIX,alfera.com.hk,PROXY
@@ -22376,6 +22377,7 @@ HOST-SUFFIX,t-msedge.net,PROXY
 HOST-SUFFIX,t-ofp.ru,PROXY
 HOST-SUFFIX,t-pulse.ru,PROXY
 HOST-SUFFIX,t-splines.com,PROXY
+HOST-SUFFIX,t-static-wv.ru,PROXY
 HOST-SUFFIX,t-static.ru,PROXY
 HOST-SUFFIX,t-stekovka.ru,PROXY
 HOST-SUFFIX,t-tech.dev,PROXY
@@ -22489,6 +22491,7 @@ HOST-SUFFIX,taylorandfrancis.com,PROXY
 HOST-SUFFIX,taylorfrancis.com,PROXY
 HOST-SUFFIX,tb-esim.ru,PROXY
 HOST-SUFFIX,tb.pro,PROXY
+HOST-SUFFIX,tb.ru,PROXY
 HOST-SUFFIX,tbank-online.com,PROXY
 HOST-SUFFIX,tbank.ru,PROXY
 HOST-SUFFIX,tbcollege.org,PROXY

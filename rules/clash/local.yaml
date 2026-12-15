@@ -1,5 +1,5 @@
 # Local CIDR List for Clash rule-provider
-# Updated: 2026-12-14 11:52:53
+# Updated: 2026-12-15 17:52:38
 # Total cidrs: 28
 payload:
   - '0.0.0.0/8'
