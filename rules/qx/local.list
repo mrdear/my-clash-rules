@@ -1,5 +1,5 @@
 # Local CIDR List for Quantumult X
-# Updated: 2026-12-15 17:52:38
+# Updated: 2026-12-16 10:44:51
 # Total cidrs: 28
 
 IP-CIDR,0.0.0.0/8,DIRECT,no-resolve
