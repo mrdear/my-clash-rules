@@ -1,6 +1,6 @@
 # GFW List for Clash rule-provider
-# Updated: 2026-12-17 04:10:15
-# Total domains: 4156
+# Updated: 2026-12-18 03:30:46
+# Total domains: 4157
 payload:
   - '+.000webhost.com'
   - '+.1-apple.com.tw'
@@ -2362,6 +2362,7 @@ payload:
   - '+.mobatek.net'
   - '+.mobile01.com'
   - '+.mobileways.de'
+  - '+.mobilism.org'
   - '+.mod.io'
   - '+.modernchinastudies.org'
   - '+.moeerolibrary.com'

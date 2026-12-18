@@ -1,6 +1,6 @@
 # GFW List for Quantumult X
-# Updated: 2026-12-17 04:10:15
-# Total domains: 4156
+# Updated: 2026-12-18 03:30:46
+# Total domains: 4157
 
 HOST-SUFFIX,000webhost.com,GFWLIST
 HOST-SUFFIX,1-apple.com.tw,GFWLIST
@@ -2362,6 +2362,7 @@ HOST-SUFFIX,mmaaxx.com,GFWLIST
 HOST-SUFFIX,mobatek.net,GFWLIST
 HOST-SUFFIX,mobile01.com,GFWLIST
 HOST-SUFFIX,mobileways.de,GFWLIST
+HOST-SUFFIX,mobilism.org,GFWLIST
 HOST-SUFFIX,mod.io,GFWLIST
 HOST-SUFFIX,modernchinastudies.org,GFWLIST
 HOST-SUFFIX,moeerolibrary.com,GFWLIST
