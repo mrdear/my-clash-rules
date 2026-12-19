@@ -1,6 +1,6 @@
 # GFW List for Quantumult X
-# Updated: 2026-12-18 03:30:46
-# Total domains: 4157
+# Updated: 2026-12-19 03:26:53
+# Total domains: 4160
 
 HOST-SUFFIX,000webhost.com,GFWLIST
 HOST-SUFFIX,1-apple.com.tw,GFWLIST
@@ -1004,6 +1004,7 @@ HOST-SUFFIX,edx-cdn.org,GFWLIST
 HOST-SUFFIX,eesti.ee,GFWLIST
 HOST-SUFFIX,eevpn.com,GFWLIST
 HOST-SUFFIX,efksoft.com,GFWLIST
+HOST-SUFFIX,ehgt.org,GFWLIST
 HOST-SUFFIX,eic-av.com,GFWLIST
 HOST-SUFFIX,eireinikotaerukai.com,GFWLIST
 HOST-SUFFIX,eksisozluk.com,GFWLIST
@@ -1969,6 +1970,7 @@ HOST-SUFFIX,itch.io,GFWLIST
 HOST-SUFFIX,itemfix.com,GFWLIST
 HOST-SUFFIX,itiger.com,GFWLIST
 HOST-SUFFIX,itigerup.com,GFWLIST
+HOST-SUFFIX,itsacg.com,GFWLIST
 HOST-SUFFIX,itshidden.com,GFWLIST
 HOST-SUFFIX,iuhrdf.org,GFWLIST
 HOST-SUFFIX,ivacy.com,GFWLIST
@@ -2510,6 +2512,7 @@ HOST-SUFFIX,nfsc.press,GFWLIST
 HOST-SUFFIX,nfscofficial.com,GFWLIST
 HOST-SUFFIX,nftstorage.link,GFWLIST
 HOST-SUFFIX,nga.mil,GFWLIST
+HOST-SUFFIX,nhentai.com,GFWLIST
 HOST-SUFFIX,nhentai.net,GFWLIST
 HOST-SUFFIX,nic.cz.cc,GFWLIST
 HOST-SUFFIX,nic.gov,GFWLIST
