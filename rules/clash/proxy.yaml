@@ -1,6 +1,6 @@
 # Proxy List for Clash rule-provider
-# Updated: 2026-12-19 03:26:54
-# Total domains: 26785
+# Updated: 2026-12-20 03:06:37
+# Total domains: 26798
 payload:
   - '000webhost.com'
   - '01.org'
@@ -4460,6 +4460,7 @@ payload:
   - 'boldgrid.com'
   - 'bolehvpn.net'
   - 'bollywoodlife.com'
+  - 'bolt.new'
   - 'boltdns.net'
   - 'bondagecomixxx.net'
   - 'bondagesex-xxx.com'
@@ -10666,6 +10667,8 @@ payload:
   - 'gopivotal.com'
   - 'gopivotal.net'
   - 'goporngate.com'
+  - 'goq.co.jp'
+  - 'goqsystem.com'
   - 'goragay.com'
   - 'gordonmoore.com'
   - 'goreforum.com'
@@ -14451,6 +14454,9 @@ payload:
   - 'lostbetsgames.com'
   - 'lotcrap.com'
   - 'louisvuitton.com'
+  - 'lovable.app'
+  - 'lovable.dev'
+  - 'lovableproject.com'
   - 'lovart.ai'
   - 'love-sextoys.co.uk'
   - 'love4porn.com'
@@ -20763,6 +20769,7 @@ payload:
   - 'sh-xuxingda.com'
   - 'sh83.xyz'
   - 'shadbase.com'
+  - 'shadcn.com'
   - 'shadeyouvpn.com'
   - 'shadowcomplex.com'
   - 'shadowlaunch.com'
@@ -23168,6 +23175,7 @@ payload:
   - 'turbogvideos.com'
   - 'turbohide.com'
   - 'turbopages.org'
+  - 'turborepo.dev'
   - 'turborepo.org'
   - 'turbotax.com'
   - 'turkeyblocks.org'
@@ -23632,6 +23640,9 @@ payload:
   - 'v.gd'
   - 'v.ps'
   - 'v.recipes'
+  - 'v0.app'
+  - 'v0.com'
+  - 'v0.dev'
   - 'v2.help'
   - 'v2.hysteria.network'
   - 'v2ex.co'
@@ -23805,7 +23816,9 @@ payload:
   - 'vepornhd.club'
   - 'veporno.net'
   - 'vercel-dns.com'
+  - 'vercel-insights.com'
   - 'vercel-status.com'
+  - 'vercel-storage.com'
   - 'vercel.app'
   - 'vercel.blog'
   - 'vercel.com'
