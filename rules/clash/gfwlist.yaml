@@ -1,5 +1,5 @@
 # GFW List for Clash rule-provider
-# Updated: 2026-12-22 05:02:49
+# Updated: 2026-12-23 04:19:44
 # Total domains: 4160
 payload:
   - '+.000webhost.com'
