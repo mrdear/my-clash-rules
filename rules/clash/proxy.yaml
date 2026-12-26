@@ -1,6 +1,6 @@
 # Proxy List for Clash rule-provider
-# Updated: 2026-12-25 04:05:48
-# Total domains: 26829
+# Updated: 2026-12-26 04:03:56
+# Total domains: 26835
 payload:
   - '000webhost.com'
   - '01.org'
@@ -3724,6 +3724,7 @@ payload:
   - 'binance.vision'
   - 'binanceapi.com'
   - 'binancecnt.com'
+  - 'binancefuture.com'
   - 'binanceru.net'
   - 'binancezh.be'
   - 'binancezh.biz'
@@ -6697,6 +6698,7 @@ payload:
   - 'delltechnologies.com'
   - 'delltechnologiescapital.com'
   - 'delltechnologiesworld.com'
+  - 'delta-dubbing.online'
   - 'deltacredit.ru'
   - 'deluxe.com.hk'
   - 'delvenetworks.com'
@@ -19747,6 +19749,7 @@ payload:
   - 'redditspace.com'
   - 'redditstatic.com'
   - 'redditstatus.com'
+  - 'reddituploads.com'
   - 'redfaptube.com'
   - 'redgifs.com'
   - 'redhat.com'
@@ -23844,6 +23847,7 @@ payload:
   - 'veporn.com'
   - 'vepornhd.club'
   - 'veporno.net'
+  - 'vercel-analytics.com'
   - 'vercel-dns.com'
   - 'vercel-insights.com'
   - 'vercel-status.com'
@@ -23853,6 +23857,7 @@ payload:
   - 'vercel.com'
   - 'vercel.dev'
   - 'vercel.events'
+  - 'vercel.link'
   - 'vercel.live'
   - 'vercel.pub'
   - 'vercel.sh'
@@ -24889,6 +24894,7 @@ payload:
   - 'weldberies.ru'
   - 'weldberres.ru'
   - 'weldberric.ru'
+  - 'welib.gl'
   - 'wellberes.ru'
   - 'wellberies.ru'
   - 'wellfuckedwife.com'
