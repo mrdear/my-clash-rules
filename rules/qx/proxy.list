@@ -1,6 +1,6 @@
 # Proxy List for Quantumult X
-# Updated: 2026-12-29 05:29:58
-# Total domains: 26977
+# Updated: 2026-12-30 04:29:08
+# Total domains: 26988
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,01.org,PROXY
@@ -938,17 +938,21 @@ HOST-SUFFIX,adpl.org.hk,PROXY
 HOST-SUFFIX,adporn.cc,PROXY
 HOST-SUFFIX,adpornu.xyz,PROXY
 HOST-SUFFIX,ads-api.duolingo.com,PROXY
+HOST-SUFFIX,ads-api.tiktok.com,PROXY
+HOST-SUFFIX,ads-api.twitter.com,PROXY
 HOST-SUFFIX,ads-gate.wildberries.ru,PROXY
 HOST-SUFFIX,ads-img.mozilla.org,PROXY
 HOST-SUFFIX,ads-integration.rustore.ru,PROXY
 HOST-SUFFIX,ads-media.wildberries.ru,PROXY
 HOST-SUFFIX,ads-pixiv.net,PROXY
+HOST-SUFFIX,ads-sg.tiktok.com,PROXY
 HOST-SUFFIX,ads-twitter.com,PROXY
 HOST-SUFFIX,ads.dahlmessenger.com,PROXY
 HOST-SUFFIX,ads.icq.com,PROXY
 HOST-SUFFIX,ads.mozilla.org,PROXY
 HOST-SUFFIX,ads.rustore.ru,PROXY
 HOST-SUFFIX,ads.sber.ru,PROXY
+HOST-SUFFIX,ads.tiktok.com,PROXY
 HOST-SUFFIX,ads.viqeo.tv,PROXY
 HOST-SUFFIX,ads.vk.com,PROXY
 HOST-SUFFIX,ads.vk.ru,PROXY
@@ -1790,6 +1794,7 @@ HOST-SUFFIX,analtime.org,PROXY
 HOST-SUFFIX,analvids.com,PROXY
 HOST-SUFFIX,analytics-adv.ozon.ru,PROXY
 HOST-SUFFIX,analytics-alv.google.com,PROXY
+HOST-SUFFIX,analytics-sg.tiktok.com,PROXY
 HOST-SUFFIX,analytics-stage.wildberries.ru,PROXY
 HOST-SUFFIX,analytics.cloud.unity3d.com,PROXY
 HOST-SUFFIX,analytics.facebook.com,PROXY
@@ -2319,6 +2324,7 @@ HOST-SUFFIX,applexpo.net,PROXY
 HOST-SUFFIX,applezh.com,PROXY
 HOST-SUFFIX,applf.com,PROXY
 HOST-SUFFIX,applfe.com,PROXY
+HOST-SUFFIX,applicationinsights.azure.com,PROXY
 HOST-SUFFIX,applicationinsights.io,PROXY
 HOST-SUFFIX,applicationinsights.net,PROXY
 HOST-SUFFIX,applle.com,PROXY
@@ -6509,7 +6515,6 @@ HOST-SUFFIX,dba.dk,PROXY
 HOST-SUFFIX,dbgjd.com,PROXY
 HOST-SUFFIX,dbmoscow.ru,PROXY
 HOST-SUFFIX,dbo-dengi.online,PROXY
-HOST-SUFFIX,dc.applicationinsights.azure.com,PROXY
 HOST-SUFFIX,dc.services.visualstudio.com,PROXY
 HOST-SUFFIX,dcapital.ru,PROXY
 HOST-SUFFIX,dcard.cc,PROXY
@@ -12525,7 +12530,6 @@ HOST-SUFFIX,imtagram.com,PROXY
 HOST-SUFFIX,imtintl.com,PROXY
 HOST-SUFFIX,imzog.com,PROXY
 HOST-SUFFIX,in-bank.ru,PROXY
-HOST-SUFFIX,in.applicationinsights.azure.com,PROXY
 HOST-SUFFIX,inaporn.com,PROXY
 HOST-SUFFIX,inasian.club,PROXY
 HOST-SUFFIX,inbox.ru,PROXY
@@ -12691,6 +12695,7 @@ HOST-SUFFIX,instgram.com,PROXY
 HOST-SUFFIX,institut-tibetain.org,PROXY
 HOST-SUFFIX,instituteofwar.org,PROXY
 HOST-SUFFIX,insuyo.xyz,PROXY
+HOST-SUFFIX,int-azure-api.net,PROXY
 HOST-SUFFIX,intagram.com,PROXY
 HOST-SUFFIX,intagrm.com,PROXY
 HOST-SUFFIX,intc.com,PROXY
@@ -14400,7 +14405,6 @@ HOST-SUFFIX,liuxiaobo.net,PROXY
 HOST-SUFFIX,liuxiaotong.com,PROXY
 HOST-SUFFIX,live-patreon-marketing.pantheonsite.io,PROXY
 HOST-SUFFIX,live-video.net,PROXY
-HOST-SUFFIX,live.applicationinsights.azure.com,PROXY
 HOST-SUFFIX,live.com,PROXY
 HOST-SUFFIX,live.com.au,PROXY
 HOST-SUFFIX,live.eu,PROXY
@@ -16568,6 +16572,7 @@ HOST-SUFFIX,namethatporn.com,PROXY
 HOST-SUFFIX,namethatpornad.com,PROXY
 HOST-SUFFIX,namu.wiki,PROXY
 HOST-SUFFIX,nan-net.com,PROXY
+HOST-SUFFIX,nano.org,PROXY
 HOST-SUFFIX,nanopool.org,PROXY
 HOST-SUFFIX,nantobank.co.jp,PROXY
 HOST-SUFFIX,nanyang.com,PROXY
@@ -19896,6 +19901,7 @@ HOST-SUFFIX,regex101.com,PROXY
 HOST-SUFFIX,regiongold.com,PROXY
 HOST-SUFFIX,registerhulu.com,PROXY
 HOST-SUFFIX,registeridm.com,PROXY
+HOST-SUFFIX,regprivate.ru,PROXY
 HOST-SUFFIX,reiporno.com,PROXY
 HOST-SUFFIX,reklama.mail.ru,PROXY
 HOST-SUFFIX,relap.mail.ru,PROXY
@@ -21834,6 +21840,7 @@ HOST-SUFFIX,starlink.com,PROXY
 HOST-SUFFIX,starott.com,PROXY
 HOST-SUFFIX,starp2p.com,PROXY
 HOST-SUFFIX,starplus.com,PROXY
+HOST-SUFFIX,starrails.com,PROXY
 HOST-SUFFIX,starship-ent.com,PROXY
 HOST-SUFFIX,starsze.icu,PROXY
 HOST-SUFFIX,start.com,PROXY
@@ -21870,6 +21877,8 @@ HOST-SUFFIX,stats.dev.telega.info,PROXY
 HOST-SUFFIX,stats.rustore.ru,PROXY
 HOST-SUFFIX,stats.telega.info,PROXY
 HOST-SUFFIX,stats.vk-portal.net,PROXY
+HOST-SUFFIX,stats.wordpress.com,PROXY
+HOST-SUFFIX,stats.wp.com,PROXY
 HOST-SUFFIX,statsmakemecry.com,PROXY
 HOST-SUFFIX,statuspage.io,PROXY
 HOST-SUFFIX,staxus.com,PROXY
@@ -23747,6 +23756,7 @@ HOST-SUFFIX,ustream.tv,PROXY
 HOST-SUFFIX,usvimosquito.com,PROXY
 HOST-SUFFIX,usvimosquitoproject.com,PROXY
 HOST-SUFFIX,utdstc.com,PROXY
+HOST-SUFFIX,utopia.cool,PROXY
 HOST-SUFFIX,utopianpal.com,PROXY
 HOST-SUFFIX,uug22.com,PROXY
 HOST-SUFFIX,uug23.com,PROXY
@@ -25229,6 +25239,7 @@ HOST-SUFFIX,willyporn.com,PROXY
 HOST-SUFFIX,wilsoncenter.org,PROXY
 HOST-SUFFIX,wimpmusic.com,PROXY
 HOST-SUFFIX,windows-int.net,PROXY
+HOST-SUFFIX,windows-ppe.net,PROXY
 HOST-SUFFIX,windows.com,PROXY
 HOST-SUFFIX,windows.net,PROXY
 HOST-SUFFIX,windows.nl,PROXY
