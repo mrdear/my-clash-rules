@@ -1,6 +1,6 @@
 # Proxy List for Quantumult X
-# Updated: 2026-12-31 04:38:30
-# Total domains: 26995
+# Updated: 2027-01-01 04:53:24
+# Total domains: 26996
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,01.org,PROXY
@@ -23262,6 +23262,7 @@ HOST-SUFFIX,tsumino.com,PROXY
 HOST-SUFFIX,tsundora.com,PROXY
 HOST-SUFFIX,tsuradou.noonvob.com,PROXY
 HOST-SUFFIX,tsyum.com,PROXY
+HOST-SUFFIX,tt.ru,PROXY
 HOST-SUFFIX,tt1069.com,PROXY
 HOST-SUFFIX,ttcdn-us.com,PROXY
 HOST-SUFFIX,ttl.com.tw,PROXY
